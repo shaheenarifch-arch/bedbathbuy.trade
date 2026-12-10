@@ -115,5 +115,19 @@
     "google_quality_passed": true,
     "eeat_score": 100,
     "seo_aeo_score": 8.68
+  },
+  {
+    "keyword": "best digital photo frame gift",
+    "title": "How to Choose the Best Digital Photo Frame Gift",
+    "description": "Learn how to pick the best digital photo frame gift: screen size, photo-sharing apps, storage and setup, plus scenarios for four Apolosign frames.",
+    "file": "best-digital-photo-frame-gift.html",
+    "date": "2026-12-10",
+    "archetype": "authority_guide",
+    "archetype_confidence": 0.55,
+    "risk_level": "low",
+    "requires_human_review": false,
+    "google_quality_passed": true,
+    "eeat_score": 100,
+    "seo_aeo_score": 9.1
   }
 ]
