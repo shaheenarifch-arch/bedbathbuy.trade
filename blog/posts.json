@@ -129,5 +129,19 @@
     "google_quality_passed": true,
     "eeat_score": 100,
     "seo_aeo_score": 9.1
+  },
+  {
+    "keyword": "is organic cotton sateen sheet set worth buying",
+    "title": "Is Organic Cotton Sateen Sheet Set Worth Buying? Compared",
+    "description": "Is organic cotton sateen sheet set worth buying? Compare a Sleep & Beyond sateen set with personalized print options and learn how to decide.",
+    "file": "is-organic-cotton-sateen-sheet-set-worth-buying.html",
+    "date": "2026-12-11",
+    "archetype": "comparison",
+    "archetype_confidence": 0.57,
+    "risk_level": "low",
+    "requires_human_review": false,
+    "google_quality_passed": true,
+    "eeat_score": 100,
+    "seo_aeo_score": 9.26
   }
 ]
