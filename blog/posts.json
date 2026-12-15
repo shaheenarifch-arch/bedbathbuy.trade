@@ -157,5 +157,19 @@
     "google_quality_passed": true,
     "eeat_score": 100,
     "seo_aeo_score": 8.81
+  },
+  {
+    "keyword": "dehumidifier with pump and no floor drain",
+    "title": "Dehumidifier With Pump and No Floor Drain: Fix Guide",
+    "description": "Using a dehumidifier with pump and no floor drain? Learn likely causes, quick checks, fixes by cause and when to stop, plus pump models to consider.",
+    "file": "dehumidifier-with-pump-and-no-floor-drain.html",
+    "date": "2026-12-15",
+    "archetype": "problem_solution",
+    "archetype_confidence": 0.57,
+    "risk_level": "low",
+    "requires_human_review": false,
+    "google_quality_passed": true,
+    "eeat_score": 100,
+    "seo_aeo_score": 8.81
   }
 ]
