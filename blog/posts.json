@@ -171,5 +171,19 @@
     "google_quality_passed": true,
     "eeat_score": 100,
     "seo_aeo_score": 8.81
+  },
+  {
+    "keyword": "best pillows for side sleepers",
+    "title": "Best Pillows for Side Sleepers: Options and Buying Guide",
+    "description": "Compare pillows for side sleepers using retailer-listed details, clear trade-offs and practical buying criteria so you can pick the right height and fit.",
+    "file": "best-pillows-for-side-sleepers.html",
+    "date": "2026-12-18",
+    "archetype": "best_products",
+    "archetype_confidence": 0.97,
+    "risk_level": "low",
+    "requires_human_review": false,
+    "google_quality_passed": true,
+    "eeat_score": 100,
+    "seo_aeo_score": 9.12
   }
 ]
