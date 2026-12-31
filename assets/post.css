@@ -30,15 +30,17 @@ main th{background:var(--tile);font-weight:600}
 .pick-name,.pick-price,.pick-cta,.pick-desc,.amz-post-picks .pick-name,.amz-post-picks .pick-cta{padding-inline:0}
 .pick-price{font-weight:500}
 .pick-cta,.amz-post-picks .pick-cta{color:var(--deep);font-weight:600;text-decoration:underline;text-underline-offset:4px}
-.amz-picks{padding-inline:0}
-.amz-card{border:0;border-radius:0;background:none;padding:0}
-.amz-card .amz-img{border-radius:0;border:1px solid var(--line)}
-.amz-card .amz-btn,.vg-btn{border-radius:0;background:var(--deep);color:#fff;font-weight:600}
-.amz-card .amz-btn:hover{background:var(--ink)}
+main .amz-picks{padding-inline:0}
+main .amz-card{border:0;border-radius:0;background:none;padding:0}
+main .amz-card .amz-img{border-radius:0;border:1px solid var(--line)}
+main .amz-card .amz-btn,main .vg-btn{border-radius:0;background:var(--deep);color:#fff;font-weight:600}
+main .amz-card .amz-btn:hover{background:var(--ink)}
 .fs-footer{margin-top:0;background:var(--ink);color:#fff;border:0;padding:44px var(--gut) 22px}
 .fs-title{font:400 1.4rem/1.2 Marcellus,Georgia,serif}
 .fs-nl input[type=email],.fs-nl button{border-radius:0;min-height:48px}
 .fs-nl button{background:#fff;color:var(--ink);font-weight:600}
 .fs-soc a{border-color:#51625f;width:44px;height:44px}
 .fs-strip,.fs-disclosure{max-width:1440px}
+main .pick .pick-desc{padding-inline:0!important}
+main .amzc-arrow{border-radius:0;box-shadow:none;border-color:var(--ink)}
 @media(max-width:760px){.toc ol{columns:1}main table{display:block;overflow-x:auto}}
