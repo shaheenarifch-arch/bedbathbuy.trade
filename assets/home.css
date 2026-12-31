@@ -30,11 +30,11 @@ button{font:inherit;color:inherit}
 .menu{display:none;width:46px;height:46px;background:none;border:1px solid var(--line);font-size:1.2rem;cursor:pointer}
 
 /* First screen: the panel takes the color of the chosen sheets */
-.room{--sheet:#1f4a5f;--on:#fff;display:grid;grid-template-columns:minmax(400px,41%) 1fr;background:var(--sheet);color:var(--on);transition:background-color .5s,color .3s}
-.room-copy{display:flex;flex-direction:column;justify-content:center;padding:clamp(32px,4vw,64px) clamp(24px,4vw,64px) clamp(32px,4vw,64px) max(var(--gut),calc((100vw - 1440px)/2 + var(--gut)))}
+.room{--sheet:#1f4a5f;--on:#fff;container-type:inline-size;display:grid;grid-template-columns:minmax(400px,41%) 1fr;background:var(--sheet);color:var(--on);transition:background-color .5s,color .3s}
+.room-copy{display:flex;flex-direction:column;justify-content:center;padding:clamp(32px,4vw,64px) clamp(24px,4vw,64px) clamp(32px,4vw,64px) max(var(--gut),calc((100cqw - 1440px)/2 + var(--gut)))}
 .room h1{font-size:clamp(2.5rem,4.7vw,4.6rem);line-height:1.04}
 .room-copy>p{margin-top:18px;max-width:40ch;font-size:1.08rem}
-.room-photo{position:relative;height:min(760px,calc(100vh - 150px));min-height:540px;overflow:hidden}
+.room-photo{position:relative;min-height:clamp(540px,calc(100vh - 150px),760px);overflow:hidden}
 .room-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:var(--pos,50% 40%)}
 .room-photo img.next{animation:sheet .5s ease both}
 @keyframes sheet{from{opacity:0}}
@@ -46,7 +46,7 @@ button{font:inherit;color:inherit}
 .room-act{display:flex;flex-wrap:wrap;align-items:center;gap:14px 26px;margin-top:18px}
 .room .btn{background:var(--on);border-color:var(--on);color:var(--sheet)}
 .room .btn:hover{background:transparent;color:var(--on)}
-.room-act a:not(.btn){font-weight:600;padding:10px 0}
+.room-act span{display:flex;gap:22px}.room-act a:not(.btn){font-weight:600;padding:10px 0}
 
 .rooms{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:16px;margin-top:32px}
 .rooms a{text-decoration:none;font:400 1.35rem/1.2 Marcellus,Georgia,serif}
@@ -73,7 +73,7 @@ button{font:inherit;color:inherit}
 .arrows{display:flex;gap:8px;flex:none}
 .arrows button{width:48px;height:48px;border:1px solid currentColor;background:none;font-size:1.4rem;line-height:1;cursor:pointer}
 .arrows button:disabled{opacity:.35;cursor:default}
-.rail{display:grid;grid-auto-flow:column;grid-auto-columns:clamp(210px,21.5vw,300px);gap:24px;overflow-x:auto;scroll-snap-type:x proximity;padding:4px 4px 18px;margin-inline:-4px;scrollbar-width:thin;scrollbar-color:var(--line) transparent}
+.rail{display:grid;grid-auto-flow:column;grid-auto-columns:clamp(210px,21.5vw,300px);gap:24px;overflow-x:auto;scroll-snap-type:x proximity;padding:4px 0 18px;scrollbar-width:thin;scrollbar-color:var(--line) transparent}
 .tabs{display:flex;flex-wrap:wrap;gap:8px 28px;margin:28px 0;border-bottom:1px solid var(--line)}
 .tabs button{background:none;border:0;border-bottom:3px solid transparent;margin-bottom:-1px;padding:12px 0;min-height:48px;font-weight:500;color:var(--mute);cursor:pointer}
 .tabs button:hover{color:var(--ink)}
@@ -90,12 +90,13 @@ button{font:inherit;color:inherit}
 
 .sale{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:32px}
 .sale article{display:flex;flex-direction:column;align-items:flex-start}
-.sale img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.sale img{width:100%;aspect-ratio:4/3;object-fit:cover;object-position:50% 0}
 .sale h3{font:400 clamp(1.5rem,2.4vw,2.1rem)/1.15 Marcellus,Georgia,serif;margin-top:20px;color:var(--clay)}
 .sale p{margin:8px 0 18px;color:var(--mute);max-width:52ch}
 .codes{list-style:none;display:flex;flex-wrap:wrap;gap:8px 28px;padding:0;margin:0 0 18px}
 .codes b{font-weight:700;border:1px dashed var(--clay);padding:4px 10px;margin-right:6px}
 
+.picks{padding-bottom:clamp(40px,5vw,72px);overflow:hidden}
 .more{background:var(--tile)}
 .more-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin:32px 0}
 .more-grid a{text-decoration:none;font-weight:600}
