@@ -1,0 +1,44 @@
+/* Blog posts, blog index and author page. Loads last, after the page's own styles and home.css. */
+:root{--text:var(--ink);--muted:var(--mute);--bg:#fff;--card:#fff;--accent:var(--deep);--accent-text:var(--deep);--accent-fg:#fff;--accent2:var(--clay);--line:#d5dddb;--soft:var(--tile);--shadow:none;--font-heading:Marcellus,Georgia,serif;--font-body:Figtree,system-ui,sans-serif;color-scheme:light}
+@media(prefers-color-scheme:dark){:root{--text:var(--ink);--muted:var(--mute);--bg:#fff;--card:#fff;--accent:var(--deep);--accent-text:var(--deep);--accent2:var(--clay);--line:#d5dddb;--soft:var(--tile)}}
+body{background:#fff;color:var(--ink);font:400 1.06rem/1.7 Figtree,system-ui,sans-serif}
+main{max-width:none;margin:0;padding:0}
+main.site-shell,main.post-plain{max-width:1440px;margin:0 auto;padding:clamp(24px,3vw,44px) var(--gut) clamp(48px,6vw,88px)}
+.article-card,.post-plain>article{max-width:900px;margin:0 auto;padding:0;border:0;border-radius:0;box-shadow:none;background:none}
+.post-plain>p{max-width:900px;margin:0 auto}
+main h1{font:400 clamp(2.2rem,4.6vw,3.7rem)/1.08 Marcellus,Georgia,serif;letter-spacing:0;margin:.35em 0 .45em;text-wrap:balance}
+main h2{font:400 clamp(1.6rem,2.7vw,2.2rem)/1.18 Marcellus,Georgia,serif;letter-spacing:0;margin:1.9em 0 .55em}
+main article h2[id]{color:var(--ink)}
+main h3{font:600 1.15rem/1.35 Figtree,system-ui,sans-serif;margin:1.6em 0 .4em}
+main p{margin:.8em 0}
+main article a:not([class]){color:var(--deep)}
+body>.disclosure{margin:0;border:0;padding:8px 16px;color:#fff;font-size:.84rem;line-height:1.55}
+aside,aside.disclosure{background:var(--tile);border:0;border-radius:0;padding:16px 20px;margin:24px 0;color:var(--mute);text-align:left;font-size:.92rem}
+.hero-image{border-radius:0;box-shadow:none;background:var(--tile);margin:24px 0 28px}
+.hero-image>div{border-radius:0!important}
+.vg-pic img,.gv-hero svg,.gv-figure svg{border-radius:0}
+.toc{border:0;border-radius:0;background:var(--tile);padding:20px 24px}
+.toc strong{color:var(--ink)}
+.gv-tag{background:var(--tile);color:var(--deep);border-radius:0;letter-spacing:0}
+section:has(> h2[id^="quick-answer"]){border:0;border-radius:0;background:var(--tile);padding:22px 26px 16px}
+section:has(> h2[id^="quick-answer"]) h2{margin-top:0}
+main table{border-radius:0;border-width:1px 0}
+main th{background:var(--tile);font-weight:600}
+.picks{gap:24px 20px}
+.pick a,.amz-post-picks .pick a{border:0;border-radius:0;background:none}
+.pick img,.amz-post-picks .pick img{border:1px solid var(--line)}
+.pick-name,.pick-price,.pick-cta,.pick-desc,.amz-post-picks .pick-name,.amz-post-picks .pick-cta{padding-inline:0}
+.pick-price{font-weight:500}
+.pick-cta,.amz-post-picks .pick-cta{color:var(--deep);font-weight:600;text-decoration:underline;text-underline-offset:4px}
+.amz-picks{padding-inline:0}
+.amz-card{border:0;border-radius:0;background:none;padding:0}
+.amz-card .amz-img{border-radius:0;border:1px solid var(--line)}
+.amz-card .amz-btn,.vg-btn{border-radius:0;background:var(--deep);color:#fff;font-weight:600}
+.amz-card .amz-btn:hover{background:var(--ink)}
+.fs-footer{margin-top:0;background:var(--ink);color:#fff;border:0;padding:44px var(--gut) 22px}
+.fs-title{font:400 1.4rem/1.2 Marcellus,Georgia,serif}
+.fs-nl input[type=email],.fs-nl button{border-radius:0;min-height:48px}
+.fs-nl button{background:#fff;color:var(--ink);font-weight:600}
+.fs-soc a{border-color:#51625f;width:44px;height:44px}
+.fs-strip,.fs-disclosure{max-width:1440px}
+@media(max-width:760px){.toc ol{columns:1}main table{display:block;overflow-x:auto}}
