@@ -5,7 +5,7 @@
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:84px;-webkit-text-size-adjust:100%}
 body{margin:0;background:#fff;color:var(--ink);font:400 1rem/1.55 Figtree,system-ui,sans-serif}
-img{display:block;max-width:100%}
+img{display:block;max-width:100%;height:auto}
 a{color:inherit;text-underline-offset:4px}
 h1,h2,h3,p{margin:0}
 h1,h2{font-family:Marcellus,Georgia,serif;font-weight:400;text-wrap:balance}
@@ -48,7 +48,7 @@ button{font:inherit;color:inherit}
 .room .btn:hover{background:transparent;color:var(--on)}
 .room-act a:not(.btn){font-weight:600;padding:10px 0}
 
-.rooms{display:grid;grid-template-columns:repeat(5,1fr);gap:16px;margin-top:32px}
+.rooms{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:16px;margin-top:32px}
 .rooms a{text-decoration:none;font:400 1.35rem/1.2 Marcellus,Georgia,serif}
 .rooms img{width:100%;aspect-ratio:3/4;object-fit:cover;margin-bottom:12px}
 .rooms a:hover span{text-decoration:underline;text-decoration-thickness:1px}
@@ -132,7 +132,7 @@ button{font:inherit;color:inherit}
 
 @media(max-width:980px){
 .menu{display:block}.navlinks{display:none;position:absolute;inset:100% 0 auto;flex-direction:column;gap:0;background:#fff;border-bottom:1px solid var(--line);padding:8px var(--gut) 18px}.navlinks.open{display:flex}.navlinks a{padding:13px 0}
-.rooms{grid-template-columns:repeat(6,1fr)}.rooms a{grid-column:span 2}.rooms a:nth-child(-n+2){grid-column:span 3}.rooms a:nth-child(-n+2) img{aspect-ratio:4/3}
+.rooms{grid-template-columns:repeat(6,minmax(0,1fr))}.rooms a{grid-column:span 2}.rooms a:nth-child(-n+2){grid-column:span 3}.rooms a:nth-child(-n+2) img{aspect-ratio:4/3}
 .eight{grid-template-columns:repeat(3,1fr)}
 }
 @media(max-width:760px){
